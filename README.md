@@ -17,6 +17,10 @@ A content-based movie recommendation system built using Python, Pandas, and Scik
 - Scikit-learn
 - Matplotlib
 
+## Screenshots
+<img width="304" height="131" alt="mov_rec" src="https://github.com/user-attachments/assets/a1b5d5b8-ac8b-4cef-83e3-7d98f99d5dab" />
+
+
 ## Concepts Used
 - Content-Based Filtering
 - TF-IDF
